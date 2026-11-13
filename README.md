@@ -2,7 +2,7 @@
 
 # Hey, I'm Yevhenii 👋
 
-### Python Developer · Founder & Builder of AQUASOFT · Open to work in Canada 🇨🇦
+### Python Developer · RHCE · AWS Certified · Founder & Builder of AQUASOFT · Open to work in Canada 🇨🇦
 
 </div>
 
@@ -15,6 +15,8 @@ I'm a backend developer, entrepreneur, and business strategist from Ukraine, cur
 Four years ago I co-founded **[AQUASOFT](https://aquasoft.kz/)** — a water filtration company in Kazakhstan (Almaty & Astana). I wore every hat: business strategy, operations, and the entire technology stack. As the **sole developer**, I built the full digital infrastructure from scratch — e-commerce platform, CRM, Kaspi marketplace integration, WhatsApp & Telegram automation, online payments, and all the backend systems that keep the business running day to day.
 
 Over four years the platform helped scale the business to **5,000+ active clients**, **100,000+ products sold** across Kazakhstan, and **50+ orders processed daily** — with in-house service teams operating in Almaty and Astana. The system is still live and the business continues to grow.
+
+On the infrastructure side, I'm a **Red Hat Certified Engineer (RHCE)** and **AWS Certified** (Solutions Architect & Developer – Associate): I manage Linux servers, automate their configuration with Ansible, and deploy on AWS.
 
 I love building things that people actually use and that make their lives easier. Now I'm looking to bring that same mindset to a team — writing clean backend code, automating the boring parts, and shipping things that matter.
 
@@ -91,6 +93,10 @@ I love building things that people actually use and that make their lives easier
 
 **Linux & DevOps**
 ![Red Hat Enterprise Linux](https://img.shields.io/badge/Red_Hat_Enterprise_Linux-EE0000?style=flat&logo=redhat&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Ansible Automation Platform](https://img.shields.io/badge/Ansible_Automation_Platform-EE0000?style=flat&logo=ansible&logoColor=white)
+![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat&logo=jinja&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat&logo=yaml&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![systemd](https://img.shields.io/badge/systemd-30D475?style=flat&logoColor=black)
 ![SELinux](https://img.shields.io/badge/SELinux-2E3436?style=flat&logoColor=white)
@@ -116,6 +122,10 @@ I love building things that people actually use and that make their lives easier
 ## Certifications
 
 <p>
+<a href="https://www.credly.com/badges/842a16e2-313a-4ab7-93fa-ee45860f0c7a/public_url"><img src="https://images.credly.com/size/110x110/images/bea533f4-c585-4240-9b7f-3d20c4fdb489/blob" width="28" height="28" align="center" alt="Red Hat Certified Engineer (RHCE)"></a>&nbsp; <b>Red Hat Certified Engineer (RHCE) in Ansible</b> — Red Hat · <i>Issued Nov 2026 · Expires Nov 2029</i>
+<br>
+<a href="https://www.credly.com/badges/3139be74-baec-45e5-8647-f5d62457ee9c/public_url"><img src="https://images.credly.com/size/110x110/images/81c20b11-1206-4b1d-b87e-707581fe0c44/blob" width="28" height="28" align="center" alt="Red Hat Certified Advanced System Administrator in Ansible"></a>&nbsp; <b>Red Hat Certified Advanced System Administrator in Ansible</b> — Red Hat · <i>Issued Nov 2026 · Expires Nov 2029</i>
+<br>
 <a href="https://www.credly.com/badges/ff8688b9-6a2c-4b58-ac5b-d98e1f736dc7/public_url"><img src="https://images.credly.com/size/110x110/images/572de0ba-2c59-4816-a59d-b0e1687e45ee/image.png" width="28" height="28" align="center" alt="Red Hat Certified System Administrator (RHCSA)"></a>&nbsp; <b>Red Hat Certified System Administrator (RHCSA)</b> — Red Hat · <i>Issued Oct 2026 · Expires Oct 2029</i>
 <br>
 <a href="https://www.credly.com/badges/d1bb2add-2d71-47dc-a5fb-409c10ac8fb2/public_url"><img src="https://images.credly.com/size/110x110/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="28" height="28" align="center" alt="AWS Certified Solutions Architect – Associate"></a>&nbsp; <b>AWS Certified Solutions Architect – Associate</b> — Amazon Web Services · <i>Issued Jun 2026 · Expires Jun 2029</i>
